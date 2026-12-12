@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "fullscreen-fix",
+  "version": "${version}",
+  "name": "Fullscreen Fix",
+  "description": "Minecraft bleibt im Vollbild offen (Borderless) und wird nicht minimiert, wenn du auf einen anderen Monitor klickst.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.fullscreenfix.FullscreenFixClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21",
+    "fabric-api": "*"
+  }
+}
